@@ -1,4 +1,3 @@
-# Welcome to ZPM
 ZPM is the C++ package manager built for everyone who uses [premake](http://premake.github.io/)!  
 We designed it to make it easy to use **libraries**, **modules** and **assets**.
 
@@ -8,7 +7,7 @@ OS          | Status
 Linux & OSX | [![Build Status](https://travis-ci.org/Zefiros-Software/ZPM.svg?branch=master)](https://travis-ci.org/Zefiros-Software/ZPM)
 Windows     | [![Build status](https://ci.appveyor.com/api/projects/status/88je1aj7pbb0un0y?svg=true)](https://ci.appveyor.com/project/PaulVisscher/zpm)
 
-## Why ZPM?
+# Why ZPM?
 
 * **Easy, cross-platform** package manager
 * Integrates with [premake5](http://premake.github.io/)
@@ -20,17 +19,17 @@ Windows     | [![Build status](https://ci.appveyor.com/api/projects/status/88je1
 
 ----
 
-## Bugs
+# Bugs
 When a bug is found, please insert it in the issue tracker, so we can resolve it as quickly as we can.
 
-## Contributing
+# Contributing
 1. Fork it!
 2. Create your feature branch: `git checkout -b my-new-feature`
 3. Commit your changes: `git commit -am 'Add some feature'`
 4. Push to the branch: `git push origin my-new-feature`
 5. Submit a pull request
 
-## Authors
+# Authors
 * Mick van Duijn <m.vanduijn@zefiros.eu>
 * Paul Visscher <p.e.visscher@zefiros.eu>
 * Koen Visscher <k.m.visscher@zefiros.eu>
