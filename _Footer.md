@@ -1,0 +1,1 @@
+Copyright © 2017 [Zefiros Software](https://zefiros.eu/)
